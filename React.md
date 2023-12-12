@@ -17,7 +17,8 @@
   * https://youtu.be/TFLvKGhrAwM?si=zzQN7-PmkVVjHkjS 
 * React + Express/Node NodeJS Backend + React Frontend
   * https://youtu.be/w3vs4a03y3I?si=BAcLxNmveO9IkbXa
-
+* How To Create a React + Flask Project
+  * https://blog.miguelgrinberg.com/post/how-to-create-a-react--flask-project
 
 # Web SPA (Single Page Application)
 ## Angular
