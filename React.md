@@ -19,3 +19,12 @@
   * https://youtu.be/w3vs4a03y3I?si=BAcLxNmveO9IkbXa
 * How To Create a React + Flask Project
   * https://blog.miguelgrinberg.com/post/how-to-create-a-react--flask-project
+
+* Arpan Neupane's Tutorial
+  * React Tutorial - useEffect In Less Than 8 Minutes: https://www.youtube.com/watch?v=FIkLJYDDWX0
+
+      [<img src="https://img.youtube.com/vi/FIkLJYDDWX0/0.jpg" alt="drawing" width="240"/>](https://youtu.be/FIkLJYDDWX0)
+  * React Tutorial - useState In Less Than 8 Minutes: https://www.youtube.com/watch?v=mjZmGyEWqkQ
+
+      [<img src="https://img.youtube.com/vi/mjZmGyEWqkQ/0.jpg" alt="drawing" width="240"/>](https://youtu.be/FIkLJYDDWX0)
+ 
