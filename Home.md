@@ -2,6 +2,10 @@
 ## Basic Concepts
 * Frontend Developer Roadmap
   * https://roadmap.sh/frontend
+* Web Developer-roadmap
+  * https://roadmap.sh/
+  * https://github.com/kamranahmedse/developer-roadmap
+
 * What, exactly, is the DOM?
   * https://bitsofco.de/what-exactly-is-the-dom/
   * https://wit.nts-corp.com/2019/02/14/5522
