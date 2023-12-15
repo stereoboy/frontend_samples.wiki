@@ -15,6 +15,11 @@
   * https://youtu.be/qcphnSqneE0?si=GXGGwtzKi59S9egA
   * https://youtu.be/MeZ3FCTub3I?si=hfXPPcVdDlkOJnMI
   * https://youtu.be/TFLvKGhrAwM?si=zzQN7-PmkVVjHkjS 
+
+      [<img src="https://img.youtube.com/vi/uE9Ncr6qInQ/0.jpg" alt="drawing" width="240"/>](https://youtu.be/uE9Ncr6qInQ)
+      [<img src="https://img.youtube.com/vi/oFiw5VvgRFg/0.jpg" alt="drawing" width="240"/>](https://youtu.be/oFiw5VvgRFg)
+      [<img src="https://img.youtube.com/vi/pRGOEtGjI-k/0.jpg" alt="drawing" width="240"/>](https://youtu.be/pRGOEtGjI-k)
+
 * React + Express/Node NodeJS Backend + React Frontend
   * https://youtu.be/w3vs4a03y3I?si=BAcLxNmveO9IkbXa
 * How To Create a React + Flask Project
