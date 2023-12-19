@@ -7,6 +7,11 @@
 * CORS(Cross-Origin-Resource Sharing) 란?
   * https://velog.io/@hoo00nn/CORSCross-Origin-Resource-Sharing-%EB%9E%80
 ## Tutorial
+* Very Basic
+  * https://youtu.be/v2GWfmZOeXI
+
+    [<img src="https://img.youtube.com/vi/v2GWfmZOeXI/0.jpg" alt="drawing" width="240"/>](https://youtu.be/v2GWfmZOeXI)
+
 * 벨로퍼트와 함께하는 모던 리액트
   * https://react.vlpt.us/
 * uijoe 유아이조 React Tutorial
