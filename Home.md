@@ -10,6 +10,9 @@
   * https://bitsofco.de/what-exactly-is-the-dom/
   * https://wit.nts-corp.com/2019/02/14/5522
 
+* Web Basic
+  * https://www.freecodecamp.org/news/html-form-input-type-and-submit-button-example/
+
 # Web SPA (Single Page Application)
 ## Angular
 * Tensorboard uses Angular
