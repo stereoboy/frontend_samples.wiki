@@ -60,4 +60,3 @@ We suggest that you begin by typing:
   cd /home/rofox/work/frontend_samples/npm_samples/typescript_test/frontend
   npm start
 ```
-```
