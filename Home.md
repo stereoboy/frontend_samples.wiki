@@ -13,6 +13,11 @@
 * Web Basic
   * https://www.freecodecamp.org/news/html-form-input-type-and-submit-button-example/
 
+## Debugging WebBrowser
+* https://www.youtube.com/watch?v=C4poqiG8ulM
+
+  [<img src="https://img.youtube.com/vi/C4poqiG8ulM/0.jpg" alt="drawing" width="240"/>](https://youtu.be/C4poqiG8ulM)
+
 # Web SPA (Single Page Application)
 ## Angular
 * Tensorboard uses Angular
