@@ -2,7 +2,6 @@
 * [[Progress]]
 * [[node.js]]
 * [[socket.io]]
-
 * [[Typescript]]
 #### Web SPA
 * [[React]]
