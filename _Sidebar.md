@@ -6,7 +6,7 @@
 * [[socket.io]]
 * [[Typescript]]
 * [[Tools]]
-  *[[Storybook]]
+  * [[Storybook]]
 
 #### Web SPA
 * [[React]]
