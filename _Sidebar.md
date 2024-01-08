@@ -3,7 +3,7 @@
 * [[docker]]
 * [[node.js]]
 * [[npm]]
-* [[socket.io]]
+* [socket.io](https://github.com/stereoboy/network_samples/wiki/socket.io)
 * [[Typescript]]
 * [[Tools]]
   * [[Storybook]]
