@@ -1,4 +1,7 @@
 ## References
+* React Three Fiber vs Three.js: A Comprehensive Guide
+  * https://graffersid.com/react-three-fiber-vs-three-js/
+
 ### Graph
 * React D3 Graph
   * https://github.com/danielcaldas/react-d3-graph
