@@ -11,6 +11,10 @@
   * https://youtu.be/v2GWfmZOeXI
 
     [<img src="https://img.youtube.com/vi/v2GWfmZOeXI/0.jpg" alt="drawing" width="240"/>](https://youtu.be/v2GWfmZOeXI)
+* Dave Gray's Tutorials
+  * https://youtube.com/playlist?list=PL0Zuz27SZ-6PrE9srvEn8nbhOOyxnWXfp&si=yNukPQPHoGI4AOcA
+  
+    [<img src="https://img.youtube.com/vi/TeeAp5zkYnI/0.jpg" alt="drawing" width="240"/>](https://youtu.be/TeeAp5zkYnI)
 
 * 벨로퍼트와 함께하는 모던 리액트
   * https://react.vlpt.us/
