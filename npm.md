@@ -1,3 +1,4 @@
+```
 $ npm view create-react-app
 
 create-react-app@5.0.1 | MIT | deps: 11 | versions: 103
@@ -29,3 +30,4 @@ dist-tags:
 canary: 3.3.0-next.38  latest: 5.0.1          next: 5.1.0-next.14    
 
 published a year ago by iansu <ian@iansutherland.ca>
+```
