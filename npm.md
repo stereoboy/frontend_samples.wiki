@@ -1,4 +1,4 @@
-* node package manager
+* Official Site
   * https://www.npmjs.com/
 ```
 $ npm view create-react-app
